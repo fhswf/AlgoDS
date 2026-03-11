@@ -1,0 +1,33 @@
+{
+  "name": "AlgoDS",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "-GitHub.copilot",
+        "-GitHub.copilot-chat",
+        "-GitHub.copilot-labs"
+      ],
+      "settings": {
+        "github.copilot.enable": false,
+        "github.copilot.editor.enableAutoCompletions": false,
+        "github.copilot.inlineSuggest.enable": false,
+        "github.copilot.chat.enabled": false,
+        "editor.inlineSuggest.enabled": false,
+        "github.copilot.advanced": {
+          "inlineChat.enabled": false,
+          "authorizationFallback": false
+        },
+        "chat.commandCenter.enabled": false,
+        "extensions.ignoreRecommendations": true,
+        "[github-copilot]": {
+          "editor.defaultFormatter": null
+        },
+        "chat.agent.enabled": false,
+        "chat.viewWelcome.enabled": false,
+        "chat.disableAIFeatures": true
+      }
+    }
+  },
+  "postCreateCommand": "code-server --uninstall GitHub.copilot 2>/dev/null; code-server --uninstall GitHub.copilot-chat 2>/dev/null; true"
+}
