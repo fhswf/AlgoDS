@@ -4,3 +4,4 @@ Mit diesem Repository können Sie die Aufgaben in den Praktika durchführen, ohn
 
 * Um Teil der FH-SWF-Organisation auf GitHub zu werden, erstellen Sie bitte einen Account und kontaktieren Sie danach bitte Ihren Professor.
 * Um einen GitHub-Education-Account zu bekommen, schauen Sie bitte [hier](https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student) nach.
+* Um die Education Benefits von GitHub zu erhalten, folgen Sie bitte die Schritten <a href="Education-Benefits.md"> hier </a>.
